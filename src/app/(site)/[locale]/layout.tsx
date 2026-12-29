@@ -11,6 +11,7 @@ import { I18n } from "@/components/site/i18n";
 import { LogoDefs } from "@/components/site/marks";
 import { MobileNav } from "@/components/site/mobile-nav";
 import { CompareTray, Shelf } from "@/components/site/shelf";
+import { isPreview } from "@/db";
 import { getAccount } from "@/lib/auth";
 import { getDict, getT, localeOf } from "@/lib/i18n";
 import { dirOf } from "@/lib/locales";
@@ -22,6 +23,9 @@ import "../../globals.css";
 
 const body = Figtree({ subsets: ["latin"], variable: "--f-body", display: "swap" });
 const display = Italiana({ subsets: ["latin"], weight: "400", variable: "--f-display", display: "swap" });
+
+/** First on the page so nobody mistakes the preview for a working request form. */
+const PreviewNote = ({ text }: { text: string }) => <p role="note" className="no-print bg-[#fff3d1] px-4 py-1 text-center text-[.85rem] font-semibold text-ink">{text}</p>;
 
 export const dynamic = "force-dynamic";
 export const viewport: Viewport = { themeColor: "#0b2436" };
@@ -42,6 +46,7 @@ export default async function Layout({ children, params }: { children: ReactNode
         <a href="#main" className="btn btn-primary fixed start-4 top-3 z-50 -translate-y-24 focus:translate-y-0">{t("nav.skip")}</a>
         <I18n value={{ locale: l, dict, whatsapp: digits(s.contact.whatsapp), tracking: true }}>
           <Shelf account={account?.favorites ?? null}>
+            {isPreview() && <PreviewNote text={t("preview.note")} />}
             <Header items={menu} />
             <main id="main" tabIndex={-1} className="outline-none">{children}</main>
             <Footer l={l} menu={menu} />

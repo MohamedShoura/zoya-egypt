@@ -34,6 +34,15 @@ const tasks: Record<string, () => Promise<void>> = {
     for (const m of JSON.parse(readFileSync("src/content/media.json", "utf8"))) await db.insert(media).values({ path: m.path, alt: m.alt, credit: m.credit, license: m.license, width: m.width, height: m.height }).onConflictDoNothing();
     console.log(`Content seeded: ${n} new items`);
   },
+  /** Snapshot for a hosted preview. Holds the published content and no staff account, so the control center stays closed. */
+  async snapshot() {
+    if (!usingEmbedded()) throw new Error("The snapshot is made from the embedded database only");
+    const { mkdirSync, writeFileSync } = await import("node:fs");
+    const file = await (db as unknown as { $client: { dumpDataDir(c: "gzip"): Promise<Blob> } }).$client.dumpDataDir("gzip");
+    mkdirSync(".preview", { recursive: true });
+    writeFileSync(".preview/db.tar.gz", Buffer.from(await file.arrayBuffer()));
+    console.log(`Preview snapshot written (${Math.round(file.size / 1024)} KB)`);
+  },
   async admin() {
     const email = (process.env.ADMIN_EMAIL || "admin@zoya.local").toLowerCase();
     const [found] = await db.select().from(users).where(eq(users.email, email));

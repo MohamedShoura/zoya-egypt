@@ -31,3 +31,9 @@ Node 22, PostgreSQL 15 or newer, a persistent folder for uploads, HTTPS.
 3. Follow [seo-migration.md](seo-migration.md).
 4. Point the domain, switch indexing on, send one real request through each form.
 5. To go back, point the domain at the old site. Keep it running for 30 days.
+
+## Preview on Vercel without a database
+
+`vercel.json` runs `scripts/vercel-build.mjs`. Without `DATABASE_URL` it builds a preview from a snapshot of the published content. A notice on every page says requests are not saved, search engines are told to stay out, and there is no staff account, so the control center cannot be opened.
+
+Set `DATABASE_URL` in the Vercel project to turn the same project into a working site: the build then creates the tables and content there. Create the administrator once from your computer with `npm run admin:create`, using the same `DATABASE_URL`.

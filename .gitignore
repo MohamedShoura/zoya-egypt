@@ -5,6 +5,8 @@ node_modules
 .env.local
 next-env.d.ts
 *.tsbuildinfo
+.preview
+.vercel
 test-results
 playwright-report
 *.zip
