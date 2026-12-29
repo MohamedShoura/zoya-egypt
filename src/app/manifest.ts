@@ -1,0 +1,2 @@
+import type { MetadataRoute } from "next";
+export default function manifest(): MetadataRoute.Manifest { return { name: "ZOYA Egypt", short_name: "ZOYA", description: "Journeys in Egypt and around the world", start_url: "/", display: "standalone", background_color: "#ffffff", theme_color: "#167052", icons: [{ src: "/icon.svg", sizes: "any", type: "image/svg+xml" }, { src: "/icon-512.png", sizes: "512x512", type: "image/png" }] }; }

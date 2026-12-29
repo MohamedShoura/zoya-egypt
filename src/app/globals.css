@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+/* Arabic fonts are served from public/fonts so the Arabic layout alone can preload them. */
+@font-face { font-family: "Zoya Plex Arabic"; font-style: normal; font-weight: 400; font-display: swap; src: url("/fonts/plex-ar-400.woff2") format("woff2"); unicode-range: U+D, U+20, U+A0, U+600-6FF, U+750-77F, U+8A0-8FF, U+2010, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: "Zoya Plex Arabic"; font-style: normal; font-weight: 500; font-display: swap; src: url("/fonts/plex-ar-500.woff2") format("woff2"); unicode-range: U+D, U+20, U+A0, U+600-6FF, U+750-77F, U+8A0-8FF, U+2010, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: "Zoya Plex Arabic"; font-style: normal; font-weight: 600; font-display: swap; src: url("/fonts/plex-ar-600.woff2") format("woff2"); unicode-range: U+D, U+20, U+A0, U+600-6FF, U+750-77F, U+8A0-8FF, U+2010, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: "Zoya Alexandria"; font-style: normal; font-weight: 300; font-display: swap; src: url("/fonts/alexandria-ar-300.woff2") format("woff2"); unicode-range: U+D, U+20, U+A0, U+600-6FF, U+750-77F, U+8A0-8FF, U+2010, U+FB50-FDFF, U+FE70-FEFC; }
+:root { --f-body-ar: "Zoya Plex Arabic"; --f-display-ar: "Zoya Alexandria"; }
+
+@theme {
+  --color-green: #167052;
+  --color-green-deep: #0f5540;
+  --color-forest: #255b49;
+  --color-navy: #163f70;
+  --color-night: #0b2436;
+  --color-star: #0e9868;
+  --color-mint: #e3f1eb;
+  --color-mist: #f4f8f7;
+  --color-ink: #10231d;
+  --color-soft: #4a5f57;
+  --color-line: #d3e0da;
+  --color-alert: #a3262a;
+  --font-body: var(--f-body), var(--f-body-ar), system-ui, sans-serif;
+  --font-display: var(--f-display), var(--f-display-ar), Georgia, serif;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html { font-family: var(--font-body); color: var(--color-ink); background: #fff; scroll-padding-top: 6rem; -webkit-text-size-adjust: 100%; }
+  html[dir="rtl"] { --font-body: var(--f-body-ar), var(--f-body), system-ui, sans-serif; --font-display: var(--f-display-ar), sans-serif; line-height: 1.75; }
+  body { font-size: 1.0625rem; line-height: 1.65; }
+  @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+  h1, h2, h3 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+  button, [role="tab"], label, select { cursor: pointer; }
+  button:disabled { cursor: not-allowed; opacity: 0.55; }
+  :focus-visible { outline: 3px solid var(--color-star); outline-offset: 3px; }
+  .on-dark :focus-visible, .on-dark:focus-visible { outline-color: #fff; }
+  ::selection { background: var(--color-green); color: #fff; }
+  dialog { color: inherit; }
+}
+
+@layer components {
+  .wrap { width: 100%; max-width: 86rem; margin-inline: auto; padding-inline: clamp(1.25rem, 4.5vw, 4rem); }
+  .band { padding-block: clamp(4.5rem, 9vw, 8.5rem); }
+  /* Display type is only ever used at 28px and above: Italiana is too thin below that. */
+  .d1, .d2, .d3 { font-family: var(--font-display); font-weight: 400; line-height: 1.04; letter-spacing: -0.012em; }
+  .d1 { font-size: clamp(2.9rem, 7.6vw, 7rem); }
+  .d2 { font-size: clamp(2.3rem, 4.8vw, 4.4rem); }
+  .d3 { font-size: clamp(1.75rem, 2.6vw, 2.35rem); line-height: 1.14; }
+  [dir="rtl"] .d1, [dir="rtl"] .d2, [dir="rtl"] .d3 { font-weight: 300; letter-spacing: 0; line-height: 1.32; }
+  [dir="rtl"] .d1 { font-size: clamp(2.4rem, 6vw, 5.4rem); }
+  [dir="rtl"] .d2 { font-size: clamp(1.95rem, 3.9vw, 3.5rem); }
+  [dir="rtl"] .d3 { font-size: clamp(1.5rem, 2.2vw, 2rem); }
+  .lead { font-size: clamp(1.1rem, 1.45vw, 1.3rem); line-height: 1.6; color: var(--color-soft); max-width: 38em; }
+  .on-dark .lead { color: #d5e4ea; }
+
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem; min-height: 3rem; padding: 0.7rem 1.6rem; font-weight: 600; font-size: 1rem; line-height: 1.2; border-radius: 3px; border: 1px solid transparent; transition: background-color 0.25s, color 0.25s, border-color 0.25s; text-align: center; }
+  .btn-primary { background: var(--color-green); color: #fff; }
+  .btn-primary:hover { background: var(--color-green-deep); }
+  .btn-line { border-color: currentColor; }
+  .btn-line:hover { background: var(--color-ink); border-color: var(--color-ink); color: #fff; }
+  .on-dark .btn-line:hover { background: #fff; border-color: #fff; color: var(--color-night); }
+  .btn-white { background: #fff; color: var(--color-green-deep); }
+  .btn-white:hover { background: var(--color-mint); }
+  .link { font-weight: 600; color: var(--color-green); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.35em; transition: text-underline-offset 0.25s; }
+  .link:hover { text-underline-offset: 0.55em; }
+  .on-dark .link { color: #fff; }
+  .icon-btn { display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; transition: background-color 0.2s, color 0.2s; }
+
+  .field { display: flex; flex-direction: column; gap: 0.4rem; font-weight: 600; font-size: 0.95rem; min-width: 0; }
+  .input { width: 100%; min-height: 3rem; padding: 0.6rem 0.9rem; font: inherit; font-weight: 400; font-size: 1rem; color: var(--color-ink); background: #fff; border: 1px solid #8fa79d; border-radius: 3px; transition: border-color 0.2s; }
+  .input:hover { border-color: var(--color-green); }
+  .input[aria-invalid="true"] { border-color: var(--color-alert); border-width: 2px; }
+  textarea.input { min-height: 7rem; line-height: 1.55; }
+  .hint { font-weight: 400; font-size: 0.9rem; color: var(--color-soft); }
+  .error { font-weight: 600; font-size: 0.92rem; color: var(--color-alert); }
+  .chip { display: inline-flex; align-items: center; gap: 0.45rem; min-height: 2.75rem; padding: 0.45rem 1.05rem; font-weight: 500; border: 1px solid #8fa79d; border-radius: 99px; background: #fff; color: var(--color-ink); transition: background-color 0.2s, color 0.2s, border-color 0.2s; }
+  .chip:hover { border-color: var(--color-green); }
+  .chip[aria-pressed="true"], .chip[aria-selected="true"], .chip:has(:checked) { background: var(--color-green); border-color: var(--color-green); color: #fff; }
+  .chip:has(:focus-visible) { outline: 3px solid var(--color-star); outline-offset: 3px; }
+
+  /* Signature shapes from the brochure: the arch window, the circle, the thin offset ring. */
+  .arch { border-radius: 999px 999px 0 0; overflow: hidden; }
+  .ring { position: relative; }
+  .ring::after { content: ""; position: absolute; inset: 0; border: 1px solid var(--color-star); border-radius: inherit; translate: 0.9rem 0.9rem; pointer-events: none; }
+  [dir="rtl"] .ring::after { translate: -0.9rem 0.9rem; }
+  .shot { position: relative; overflow: hidden; background: #cfddd8; }
+  .shot img { object-fit: cover; transition: scale 1.2s var(--ease-out); }
+  .zoom:hover .shot img, .zoom:focus-visible .shot img { scale: 1.045; }
+  .flip { }
+  [dir="rtl"] .flip { scale: -1 1; }
+  .rail { display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-inline: calc(clamp(1.25rem, 4.5vw, 4rem) * -1); padding-inline: clamp(1.25rem, 4.5vw, 4rem); scroll-padding-inline: clamp(1.25rem, 4.5vw, 4rem); }
+  .rail::-webkit-scrollbar { display: none; }
+  .rail > * { scroll-snap-align: start; flex-shrink: 0; }
+  .prose-z > * + * { margin-top: 1.1em; }
+  .prose-z h2 { font-family: var(--font-display); font-size: clamp(1.75rem, 2.6vw, 2.35rem); font-weight: 400; line-height: 1.2; margin-top: 1.6em; }
+  .facts { display: grid; grid-template-columns: auto 1fr; column-gap: 1.75rem; }
+  .facts dt, .facts dd { padding-block: 0.85rem; border-top: 1px solid var(--color-line); }
+  .facts dt { color: var(--color-soft); }
+  .facts dd { font-weight: 500; }
+}
+
+/* Destination panels: the hovered or focused one opens, the others make room. */
+@media (min-width: 768px) { .panels { display: flex; } }
+.panels { gap: 0.6rem; height: clamp(26rem, 44vw, 38rem); }
+.panels > a { position: relative; flex: 1 1 0; min-width: 0; overflow: hidden; container-type: inline-size; transition: flex-grow 0.8s var(--ease-out); }
+.panels > a:first-child { flex-grow: 3.2; }
+.panels:hover > a, .panels:focus-within > a { flex-grow: 1; }
+.panels > a:hover, .panels > a:focus-visible { flex-grow: 3.6 !important; }
+.panels .name { font-size: clamp(1.15rem, 15cqw, 2.1rem); }
+.panels .more { opacity: 0; transition: opacity 0.3s; }
+.panels > a:first-child .more { opacity: 1; }
+.panels:hover > a .more, .panels:focus-within > a .more { opacity: 0; }
+.panels > a:hover .more, .panels > a:focus-visible .more { opacity: 1 !important; transition-delay: 0.25s; }
+
+.comet-draw { stroke-dasharray: 1; stroke-dashoffset: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .comet-draw { animation: draw 2.2s var(--ease-out) both; }
+  @keyframes draw { from { stroke-dashoffset: 1; } }
+  .drift { animation: drift 16s ease-out both; }
+  @keyframes drift { from { scale: 1.07; } }
+  @supports (animation-timeline: view()) {
+    .rise { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 55%; }
+    @keyframes rise { from { translate: 0 3rem; } }
+    .parallax img { animation: par linear both; animation-timeline: view(); }
+    @keyframes par { from { object-position: 50% 30%; } to { object-position: 50% 70%; } }
+  }
+  .page-in { animation: pagein 0.5s var(--ease-out); }
+  @keyframes pagein { from { translate: 0 0.75rem; } }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
+
+/* Header is transparent only while a photograph sits behind it. */
+.hdr { background: #fff; color: var(--color-ink); border-bottom: 1px solid var(--color-line); transition: background-color 0.35s, color 0.35s, border-color 0.35s; }
+body:has([data-hero]) .hdr:not([data-solid]) { background: transparent; color: #fff; border-color: transparent; }
+body:has([data-hero]) main { margin-top: -5rem; }
+.sheet::backdrop { background: rgb(11 36 54 / 0.55); }
+body:has(dialog[open]) { overflow: hidden; }
+@media (max-width: 1023px) { footer { padding-bottom: 4.25rem; } } /* room for the bottom bar, in the footer colour */
+@media print { .hdr, .no-print, footer { display: none !important; } }
+
+/* The concierge button steps up when a bar sits at the bottom, and stays out of the trip builder. */
+@media (max-width: 1023px) { body:has([data-bar]) .fab { bottom: 9.6rem; } }
+body:has([data-builder]) .fab { display: none; }

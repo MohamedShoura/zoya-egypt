@@ -1,0 +1,444 @@
+[
+ {
+  "path": "/media/giza.jpg",
+  "alt": {
+   "en": "The three pyramids of Giza across the sand",
+   "ar": "أهرامات الجيزة الثلاثة وسط الرمال"
+  },
+  "credit": "Ricardo Liberato",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg",
+  "width": 1920,
+  "height": 1276
+ },
+ {
+  "path": "/media/giza-sphinx.jpg",
+  "alt": {
+   "en": "The Great Sphinx with a pyramid behind it",
+   "ar": "أبو الهول وخلفه أحد الأهرامات"
+  },
+  "credit": "Kallerna",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Great_Sphinx_of_Giza_and_Pyramid_of_Cheops.jpg",
+  "width": 1920,
+  "height": 1280
+ },
+ {
+  "path": "/media/cairo.jpg",
+  "alt": {
+   "en": "Mosque of Muhammad Ali in the Cairo Citadel",
+   "ar": "مسجد محمد علي في قلعة القاهرة"
+  },
+  "credit": "Kallerna",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Muhammad_Ali_Mosque_1.jpg",
+  "width": 1920,
+  "height": 1424
+ },
+ {
+  "path": "/media/luxor.jpg",
+  "alt": {
+   "en": "Columns of Luxor Temple under a clear sky",
+   "ar": "أعمدة معبد الأقصر تحت سماء صافية"
+  },
+  "credit": "Marc Ryckaert",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Luxor_Temple_R15.jpg",
+  "width": 1920,
+  "height": 1259
+ },
+ {
+  "path": "/media/luxor-balloon.jpg",
+  "alt": {
+   "en": "Hot-air balloon over the west bank of Luxor",
+   "ar": "بالون هواء ساخن فوق البر الغربي بالأقصر"
+  },
+  "credit": "Marcosleal",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Balloon_over_Luxor_-_Egypt_denoised.jpg",
+  "width": 1920,
+  "height": 1275
+ },
+ {
+  "path": "/media/nile-cruise.jpg",
+  "alt": {
+   "en": "Two feluccas on the Nile at Luxor",
+   "ar": "فلوكتان على النيل عند الأقصر"
+  },
+  "credit": "Marc Ryckaert",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Luxor_Nile_R16.jpg",
+  "width": 1920,
+  "height": 1222
+ },
+ {
+  "path": "/media/aswan.jpg",
+  "alt": {
+   "en": "Painted Nubian house near Aswan",
+   "ar": "بيت نوبي ملوّن قرب أسوان"
+  },
+  "credit": "Petar Milošević",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Art_on_Nubian_house,_Nagaa_Suhayl_Gharb,_Egypt.jpg",
+  "width": 1920,
+  "height": 1108
+ },
+ {
+  "path": "/media/alexandria.jpg",
+  "alt": {
+   "en": "Reading hall of the Bibliotheca Alexandrina",
+   "ar": "قاعة القراءة في مكتبة الإسكندرية"
+  },
+  "credit": "Mona Abo-Abda",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Bibliotiqa_Alexandria_9_edited.jpg",
+  "width": 1920,
+  "height": 1280
+ },
+ {
+  "path": "/media/hurghada.jpg",
+  "alt": {
+   "en": "Dive boats near Paradise Island, Hurghada",
+   "ar": "مراكب غوص قرب جزيرة بارادايس بالغردقة"
+  },
+  "credit": "Kallerna",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Boats_near_Paradise_Island,_Hurghada.jpg",
+  "width": 1920,
+  "height": 1280
+ },
+ {
+  "path": "/media/reef.jpg",
+  "alt": {
+   "en": "Coral and fish in Ras Muhammad National Park",
+   "ar": "شعاب مرجانية وأسماك في محمية رأس محمد"
+  },
+  "credit": "Diego Delso",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Arrecife_de_coral_(Acropora_hemprichii,_Xenia_umbellata,_Siderastrea_savignyana),_parque_nacional_Ras_Muhammad,_Egipto,_2022-03-27,_DD_92.jpg",
+  "width": 1920,
+  "height": 1280
+ },
+ {
+  "path": "/media/sharm-el-sheikh.jpg",
+  "alt": {
+   "en": "Coral and fish in Ras Muhammad, near Sharm El Sheikh",
+   "ar": "شعاب وأسماك في رأس محمد قرب شرم الشيخ"
+  },
+  "credit": "Diego Delso",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Arrecife_de_coral_(Acropora_hemprichii,_Xenia_umbellata,_Siderastrea_savignyana),_parque_nacional_Ras_Muhammad,_Egipto,_2022-03-27,_DD_92.jpg",
+  "width": 1920,
+  "height": 1280
+ },
+ {
+  "path": "/media/el-gouna.jpg",
+  "alt": {
+   "en": "Stone-domed house in El Gouna",
+   "ar": "بيت حجري بقباب في الجونة"
+  },
+  "credit": "Marc Ryckaert",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:El_Gouna_Turtle_House_R01.jpg",
+  "width": 1920,
+  "height": 1275
+ },
+ {
+  "path": "/media/marsa-alam.jpg",
+  "alt": {
+   "en": "Green sea turtle over seagrass near Marsa Alam",
+   "ar": "سلحفاة خضراء فوق الأعشاب البحرية قرب مرسى علم"
+  },
+  "credit": "Alexander Vasenin",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Green_sea_turtle_near_Marsa_Alam.JPG",
+  "width": 1920,
+  "height": 1440
+ },
+ {
+  "path": "/media/dahab.jpg",
+  "alt": {
+   "en": "The Blue Hole near Dahab",
+   "ar": "البلو هول قرب دهب"
+  },
+  "credit": "Petar Milošević",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Blue_Whole,_Dahab.jpg",
+  "width": 1920,
+  "height": 1280
+ },
+ {
+  "path": "/media/istanbul.jpg",
+  "alt": {
+   "en": "The Bosphorus and Galata Tower, Istanbul",
+   "ar": "البوسفور وبرج غلطة في إسطنبول"
+  },
+  "credit": "Nino Verde",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Golden_horn_view.jpg",
+  "width": 1920,
+  "height": 1280
+ },
+ {
+  "path": "/media/dubai.jpg",
+  "alt": {
+   "en": "Burj Al Arab behind palms and water, Dubai",
+   "ar": "برج العرب خلف النخيل والماء في دبي"
+  },
+  "credit": "Diego Delso",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Madinat_Jumeirah-Dubai3303.JPG",
+  "width": 1920,
+  "height": 1301
+ },
+ {
+  "path": "/media/maldives.jpg",
+  "alt": {
+   "en": "Beach and water villas in the Maldives",
+   "ar": "شاطئ وفيلات فوق الماء في المالديف"
+  },
+  "credit": "Martin Falbisoner",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Diamonds_Thudufushi_Beach_and_Water_Villas,_May_2017_-15.jpg",
+  "width": 1920,
+  "height": 1294
+ },
+ {
+  "path": "/media/phuket.jpg",
+  "alt": {
+   "en": "Quiet beach at dawn in Phuket",
+   "ar": "شاطئ هادئ عند الفجر في بوكيت"
+  },
+  "credit": "Nino Verde",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Banana_beach_Phuket_2017_-_02.jpg",
+  "width": 1920,
+  "height": 1280
+ },
+ {
+  "path": "/media/paris.jpg",
+  "alt": {
+   "en": "The Eiffel Tower lit at dusk",
+   "ar": "برج إيفل مضاءً عند الغروب"
+  },
+  "credit": "Jorge Royan",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Paris_-_Eiffel_Tower_in_the_evening_-_4210.jpg",
+  "width": 1920,
+  "height": 1280
+ },
+ {
+  "path": "/media/rome.jpg",
+  "alt": {
+   "en": "St Peter's dome and the Tiber at night, Rome",
+   "ar": "قبة القديس بطرس ونهر التيبر ليلاً في روما"
+  },
+  "credit": "Jebulon",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Ponte_Vittorio_Emanuele_II_San_Pietro,_Rome,_Italy.jpg",
+  "width": 1920,
+  "height": 1243
+ },
+ {
+  "path": "/media/santorini.jpg",
+  "alt": {
+   "en": "Ships in the caldera of Santorini",
+   "ar": "سفن في كالديرا سانتوريني"
+  },
+  "credit": "Norbert Nagel",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Caldera_of_Santorini_-_Nea_Kameni_-_seen_from_Fira_Thira.jpg",
+  "width": 1920,
+  "height": 1272
+ },
+ {
+  "path": "/media/kenya.jpg",
+  "alt": {
+   "en": "Bare trees on green grassland in Amboseli, Kenya",
+   "ar": "أشجار عارية وسط مراعٍ خضراء في أمبوسيلي بكينيا"
+  },
+  "credit": "Diego Delso",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Paisaje_en_el_parque_nacional_de_Amboseli,_Kenia,_2024-05-23,_DD_20-22_HDR.jpg",
+  "width": 1920,
+  "height": 962
+ },
+ {
+  "path": "/media/cape-town.jpg",
+  "alt": {
+   "en": "Table Mountain above Cape Town",
+   "ar": "جبل الطاولة فوق مدينة كيب تاون"
+  },
+  "credit": "Daniel Case",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Cape_Town_dawn_cityscape_with_Table_Mountain.jpg",
+  "width": 1920,
+  "height": 1076
+ },
+ {
+  "path": "/media/madinah.jpg",
+  "alt": {
+   "en": "People praying at sunrise outside the Prophet's Mosque, Madinah",
+   "ar": "مصلّون عند الشروق في ساحة المسجد النبوي بالمدينة المنورة"
+  },
+  "credit": "Ibuz4u",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Masjid-e-Nabawi_During_Sunrise_May_2016.jpg",
+  "width": 1920,
+  "height": 1350
+ },
+ {
+  "path": "/media/eclipse.jpg",
+  "alt": {
+   "en": "Total solar eclipse of 2017, seen from Rexburg, Idaho",
+   "ar": "كسوف كلي للشمس عام 2017 من ريكسبرغ بولاية أيداهو"
+  },
+  "credit": "Daniel Case",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:2017_total_solar_eclipse_at_Rexburg,_ID.jpg",
+  "width": 1920,
+  "height": 1240
+ },
+ {
+  "path": "/media/cruise.jpg",
+  "alt": {
+   "en": "Cruise ship lit up at night in Istanbul",
+   "ar": "سفينة سياحية مضاءة ليلاً في إسطنبول"
+  },
+  "credit": "Alexxx1979",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Istanbul_Bosphorus_Cruise_ship_Costa_Fascinosa_IMG_7437_1800.jpg",
+  "width": 1920,
+  "height": 1072
+ },
+ {
+  "path": "/media/conference.jpg",
+  "alt": {
+   "en": "Microphones on a meeting table in Berlin",
+   "ar": "ميكروفونات على طاولة اجتماعات في برلين"
+  },
+  "credit": "Andreas Praefcke",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:BMF_Europasaal_3.jpg",
+  "width": 1920,
+  "height": 1440
+ },
+ {
+  "path": "/media/abu-simbel.jpg",
+  "alt": {
+   "en": "Cruise boat on Lake Nasser near Abu Simbel",
+   "ar": "مركب سياحي في بحيرة ناصر قرب أبو سمبل"
+  },
+  "credit": "Karelj",
+  "license": "Public domain",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self",
+  "source": "https://commons.wikimedia.org/wiki/File:Abu_Simbel_Egypt_14.jpg",
+  "width": 1920,
+  "height": 1048
+ },
+ {
+  "path": "/media/philae.jpg",
+  "alt": {
+   "en": "Philae Temple seen from the water",
+   "ar": "معبد فيلة من فوق الماء"
+  },
+  "credit": "Warren LeMay",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Philae_Temple_Complex,_Agilkia_Island,_Aswan,_AG,_EGY_(48027160717).jpg",
+  "width": 1920,
+  "height": 1440
+ },
+ {
+  "path": "/media/cairo-lane.jpg",
+  "alt": {
+   "en": "Old stone walls and a carved window in Khan el-Khalili, Cairo",
+   "ar": "جدران حجرية قديمة ومشربية في خان الخليلي بالقاهرة"
+  },
+  "credit": "Warren LeMay",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Khan_el-Khalili,_Old_Cairo,_al-Q%C4%81hirah,_CG,_EGY_(47911516671).jpg",
+  "width": 1920,
+  "height": 1440
+ },
+ {
+  "path": "/media/white-desert.jpg",
+  "alt": {
+   "en": "Mushroom-shaped chalk rock in the White Desert",
+   "ar": "صخرة طباشيرية على شكل فطر في الصحراء البيضاء"
+  },
+  "credit": "Explore White Desert",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Mushroom_Rock_at_golden_hour,_White_Desert,_Egypt.jpg",
+  "width": 1280,
+  "height": 990
+ },
+ {
+  "path": "/media/siwa.jpg",
+  "alt": {
+   "en": "Sand dunes at Siwa Oasis",
+   "ar": "كثبان رملية في واحة سيوة"
+  },
+  "credit": "Nahedmahmoud",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:DUNES_IN_SIWA_OASIS_copy_01.jpg",
+  "width": 1280,
+  "height": 625
+ },
+ {
+  "path": "/media/bali.jpg",
+  "alt": {
+   "en": "View over the Tegallalang rice terraces from a café in Bali",
+   "ar": "إطلالة على مدرجات أرز تيغالالانغ من مقهى في بالي"
+  },
+  "credit": "EverettSlane",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Tegallalang_Rice_Terraces.jpg",
+  "width": 1280,
+  "height": 960
+ },
+ {
+  "path": "/media/north-coast.jpg",
+  "alt": {
+   "en": "Ageeba beach near Marsa Matruh on the North Coast",
+   "ar": "شاطئ عجيبة قرب مرسى مطروح في الساحل الشمالي"
+  },
+  "credit": "Muhammad khamis",
+  "license": "Public domain",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self",
+  "source": "https://commons.wikimedia.org/wiki/File:Ageba-Matrouh_,Egypt.jpg",
+  "width": 1280,
+  "height": 644
+ }
+]
