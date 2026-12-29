@@ -13,14 +13,14 @@ import { JsonLd, meta } from "@/lib/seo";
 import { getItem, listContent, SITE_URL } from "@/lib/site";
 type P = { params: Promise<{ locale: string; slug: string }> };
 export async function generateMetadata({ params }: P): Promise<Metadata> { const l = await localeOf(params), s = await getItem("service", (await params).slug); return s ? meta(l, `/services/${s.slug}`, pick(s.seoTitle, l) || pick(s.name, l), pick(s.seoDescription, l) || pick(s.body, l), { image: s.image }) : {}; }
-const TAG: Record<string, string> = { "umrah-hajj": "faith", "corporate-travel": "business", mice: "business", "schools-universities": "study" };
+const TAG: Record<string, string> = { "corporate-travel": "business", mice: "business", "schools-universities": "study" };
 export default async function Page({ params }: P) {
   const l = await localeOf(params), { slug } = await params;
   const [t, s, all, faqs] = await Promise.all([getT(l), getItem("service", slug), getJourneys(l), listContent("faq")]);
   if (!s) notFound();
   const name = pick(s.name, l), biz = s.group === "business";
   const js = TAG[slug] ? all.filter((j) => j.tags.includes(TAG[slug])).slice(0, 3) : [];
-  const qs = faqs.filter((f) => (s.group === "faith" ? ["faith", "price"] : biz ? ["business"] : ["price", "planning"]).includes(f.topic)).slice(0, 4);
+  const qs = faqs.filter((f) => (biz ? ["business"] : ["price", "planning"]).includes(f.topic)).slice(0, 4);
   return (<>
     <PhotoHead image={s.image} alt={await altFor(s.image, l, name)} title={name} text={pick(s.summary, l)} crumbs={<Crumbs l={l} light items={[{ label: t(biz ? "nav.business" : "nav.services"), path: biz ? "/business" : "/services" }, { label: name }]} />} />
     <section className="wrap grid gap-14 py-16 lg:grid-cols-[1.3fr_1fr] lg:gap-20 lg:py-24">

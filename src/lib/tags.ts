@@ -12,7 +12,6 @@ export const TAGS = {
   wellness: { en: "Wellness & rest", ar: "استجمام وراحة" },
   city: { en: "City breaks", ar: "مدن" },
   nature: { en: "Nature & wildlife", ar: "طبيعة وحياة برية" },
-  faith: { en: "Faith journeys", ar: "رحلات دينية" },
   study: { en: "School & university", ar: "مدارس وجامعات" },
   business: { en: "Business & groups", ar: "أعمال ومجموعات" },
 } satisfies Record<string, L>;

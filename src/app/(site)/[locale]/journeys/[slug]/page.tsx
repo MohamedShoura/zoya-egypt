@@ -35,7 +35,7 @@ export default async function Page({ params }: P) {
   const wa = [{ label: t("wa.journey"), value: pick(j.title, l) }, { label: t("compare.duration"), value: duration }];
   const list = (x: { en: string; ar: string }[]) => <ul className="mt-4 space-y-2.5">{x.map((i, n) => <li key={n} className="flex gap-3"><Star className="mt-1.5 size-3 shrink-0 text-star" /><span>{pick(i, l)}</span></li>)}</ul>;
   const facts = (["hotels", "rooms", "meals", "flights", "transfers", "tours", "cancellation"] as const).filter((k) => pick(j[k], l));
-  const faq = faqs.filter((f) => ["price", "planning"].includes(f.topic) || (f.topic === "faith" && j.tags.includes("faith")) || (f.topic === "business" && j.tags.includes("business"))).slice(0, 5);
+  const faq = faqs.filter((f) => ["price", "planning"].includes(f.topic) || (f.topic === "business" && j.tags.includes("business"))).slice(0, 5);
   return (
     <>
       <TrackView name="package_view" slug={slug} />

@@ -59,7 +59,7 @@ const tasks: Record<string, () => Promise<void>> = {
     const day = 86400_000, now = Date.now();
     const rows: [string, string, string, string[], string | null, string, number][] = [
       ["DEMO Family A", "trip", "new", ["hurghada"], "red-sea-reset", "google", 1], ["DEMO Couple B", "quote", "contacted", ["maldives"], "maldives-for-two", "instagram", 3], ["DEMO Pharma C", "corporate", "proposal", ["sharm-el-sheikh"], "team-days-by-the-sea", "linkedin", 9],
-      ["DEMO School D", "corporate", "qualified", ["alexandria", "giza"], "history-days-for-schools", "direct", 6], ["DEMO Visitor E", "trip", "won", ["cairo", "luxor", "aswan"], "cairo-and-the-nile", "google", 20], ["DEMO Pilgrim F", "quote", "lost", [], "umrah-around-your-family", "facebook", 25], ["DEMO Visitor G", "concierge", "negotiation", ["luxor"], "luxor-eclipse-2027", "direct", 12],
+      ["DEMO School D", "corporate", "qualified", ["alexandria", "giza"], "history-days-for-schools", "direct", 6], ["DEMO Visitor E", "trip", "won", ["cairo", "luxor", "aswan"], "cairo-and-the-nile", "google", 20], ["DEMO Couple F", "quote", "lost", ["maldives"], "maldives-for-two", "facebook", 25], ["DEMO Visitor G", "concierge", "negotiation", ["luxor"], "luxor-eclipse-2027", "direct", 12],
     ];
     for (const [name, kind, stage, dest, journeySlug, source, ago] of rows) {
       const createdAt = new Date(now - ago * day);

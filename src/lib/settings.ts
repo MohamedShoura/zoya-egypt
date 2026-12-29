@@ -25,8 +25,8 @@ export const DEFAULT_SETTINGS = {
   seo: {
     titleEn: "ZOYA Egypt | Travel, events and educational journeys",
     titleAr: "زويا مصر | سفر وفعاليات ورحلات تعليمية",
-    descriptionEn: "Journeys across Egypt and abroad, Umrah and Hajj, corporate travel, conferences and school trips, planned with a ZOYA consultant in Cairo.",
-    descriptionAr: "رحلات داخل مصر وخارجها، وعمرة وحج، وسفر شركات ومؤتمرات ورحلات مدرسية، يخططها معك مستشار من زويا في القاهرة.",
+    descriptionEn: "Journeys across Egypt and abroad, corporate travel, conferences and school trips, planned with a ZOYA consultant in Cairo.",
+    descriptionAr: "رحلات داخل مصر وخارجها، وسفر شركات ومؤتمرات ورحلات مدرسية، يخططها معك مستشار من زويا في القاهرة.",
     allowIndexing: false as boolean,
   },
 };

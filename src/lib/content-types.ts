@@ -22,9 +22,9 @@ export const SCHEMAS = {
     dates: z.array(z.string()).default([]), seoTitle: L.optional(), seoDescription: L.optional(),
   }),
   experience: z.object({ name: LReq, summary: LReq, body: LReq, image: z.string().min(1), tags, points: z.array(L).default([]), seoTitle: L.optional(), seoDescription: L.optional() }),
-  service: z.object({ name: LReq, summary: LReq, body: LReq, image: z.string().min(1), group: z.enum(["travel", "business", "faith"]), flag: z.string(), points: z.array(L).default([]), seoTitle: L.optional(), seoDescription: L.optional() }),
+  service: z.object({ name: LReq, summary: LReq, body: LReq, image: z.string().min(1), group: z.enum(["travel", "business"]), flag: z.string(), points: z.array(L).default([]), seoTitle: L.optional(), seoDescription: L.optional() }),
   story: z.object({ title: LReq, excerpt: LReq, image: z.string().min(1), date: z.string(), body: z.array(L).default([]), related: slugs, seoTitle: L.optional(), seoDescription: L.optional() }),
-  faq: z.object({ q: LReq, a: LReq, topic: z.enum(["planning", "price", "business", "faith", "account"]) }),
+  faq: z.object({ q: LReq, a: LReq, topic: z.enum(["planning", "price", "business", "account"]) }),
   testimonial: z.object({ name: z.string().min(1), context: L, text: LReq, permission: z.boolean().default(false) }),
   offer: z.object({ title: LReq, text: LReq, image: z.string().min(1), journey: z.string().default(""), price: z.number().nullable().default(null), currency: z.string().default("EGP"), validUntil: z.string().min(1), conditions: L }),
 } as const;
@@ -54,7 +54,7 @@ export const EDITOR: Record<ContentType, { label: string; plural: string; title:
   experience: { label: "Experience", plural: "Experiences", title: "name", path: "experiences", fields: [
     { key: "name", label: "Name", kind: "l" }, { key: "summary", label: "Summary", kind: "ltext" }, { key: "body", label: "Text", kind: "ltext" }, { key: "image", label: "Photo", kind: "image" }, { key: "tags", label: "Tags", kind: "tags" }, { key: "points", label: "Ideas", kind: "llist" }, ...seo ] },
   service: { label: "Service", plural: "Services", title: "name", path: "services", fields: [
-    { key: "name", label: "Name", kind: "l" }, { key: "summary", label: "Summary", kind: "ltext" }, { key: "body", label: "Text", kind: "ltext" }, { key: "image", label: "Photo", kind: "image" }, { key: "group", label: "Group", kind: "select", options: ["travel", "business", "faith"] }, { key: "flag", label: "Service switch", kind: "text", hint: "The page is public only while this switch is on in Service activation." }, { key: "points", label: "What it covers", kind: "llist" }, ...seo ] },
+    { key: "name", label: "Name", kind: "l" }, { key: "summary", label: "Summary", kind: "ltext" }, { key: "body", label: "Text", kind: "ltext" }, { key: "image", label: "Photo", kind: "image" }, { key: "group", label: "Group", kind: "select", options: ["travel", "business"] }, { key: "flag", label: "Service switch", kind: "text", hint: "The page is public only while this switch is on in Service activation." }, { key: "points", label: "What it covers", kind: "llist" }, ...seo ] },
   story: { label: "Story", plural: "Stories", title: "title", path: "stories", fields: [
     { key: "title", label: "Title", kind: "l" }, { key: "excerpt", label: "Excerpt", kind: "ltext" }, { key: "image", label: "Photo", kind: "image" }, { key: "date", label: "Date", kind: "date" }, { key: "body", label: "Paragraphs", kind: "llist", hint: "Start a paragraph with ## to make it a heading." }, { key: "related", label: "Related journeys", kind: "slugs", of: "journey" }, ...seo ] },
   offer: { label: "Offer", plural: "Special offers", title: "title", fields: [
@@ -62,6 +62,6 @@ export const EDITOR: Record<ContentType, { label: string; plural: string; title:
   testimonial: { label: "Testimonial", plural: "Testimonials", title: "name", fields: [
     { key: "name", label: "Customer name", kind: "text" }, { key: "context", label: "Trip or company", kind: "l" }, { key: "text", label: "Their words", kind: "ltext" }, { key: "permission", label: "Written permission on file", kind: "bool", hint: "Required before it can be shown." } ] },
   faq: { label: "Question", plural: "FAQs", title: "q", fields: [
-    { key: "q", label: "Question", kind: "l" }, { key: "a", label: "Answer", kind: "ltext", hint: "The concierge answers from these texts." }, { key: "topic", label: "Topic", kind: "select", options: ["planning", "price", "business", "faith", "account"] } ] },
+    { key: "q", label: "Question", kind: "l" }, { key: "a", label: "Answer", kind: "ltext", hint: "The concierge answers from these texts." }, { key: "topic", label: "Topic", kind: "select", options: ["planning", "price", "business", "account"] } ] },
 };
 export const CONTENT_TYPES = Object.keys(EDITOR) as ContentType[];

@@ -27,7 +27,7 @@ export const buildMenu = cache(async (l: Locale): Promise<MenuItem[]> => {
       { title: t("menu.styles"), links: exps.map((e) => ({ href: h(`/experiences/${e.slug}`), label: pick(e.name, l) })) },
       { title: t("menu.tools"), links: [{ href: h("/plan"), label: t("cta.plan"), note: t("menu.planNote") }, { href: h("/mood"), label: t("mood.start"), note: t("menu.moodNote") }, { href: h("/compare"), label: t("compare.title"), note: t("menu.compareNote") }, { href: h("/destinations"), label: t("menu.map"), note: t("menu.mapNote") }, ...(offers.length ? [{ href: h("/offers"), label: t("nav.offers") }] : [])] },
     ], photo: photo("siwa") },
-    n.showServices && { key: "services", label: t("nav.services"), href: h("/services"), groups: [{ links: svc(["travel", "faith"]) }] },
+    n.showServices && { key: "services", label: t("nav.services"), href: h("/services"), groups: [{ links: svc(["travel"]) }] },
     n.showBusiness && { key: "business", label: t("nav.business"), href: h("/business"), groups: [{ links: [...svc(["business"]), { href: h("/business/request"), label: t("co.title"), note: t("menu.coNote") }] }] },
     n.showStories && { key: "stories", label: t("nav.stories"), href: h("/stories") },
     n.showAbout && { key: "about", label: t("nav.about"), href: h("/about") },

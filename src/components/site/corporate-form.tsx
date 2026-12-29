@@ -4,7 +4,7 @@ import type { Key } from "@/dict/ui";
 import { useI18n } from "./i18n";
 import { contactOf, ContactFields, Field, Thanks, useLead } from "./lead-form";
 const TYPES = ["company", "pharma", "agency", "school", "ngo", "organizer", "other"] as const;
-const EVENTS = ["trip", "conference", "incentive", "retreat", "launch", "exhibition", "school", "individual", "umrah"] as const;
+const EVENTS = ["trip", "conference", "incentive", "retreat", "launch", "exhibition", "school", "individual"] as const;
 const SERVICES = ["flights", "hotels", "transport", "venue", "registration", "programme", "social", "onsite"] as const;
 /** Collects a full brief and opens a corporate opportunity in the CRM. */
 export function CorporateForm({ defaultEvent = "" }: { defaultEvent?: string }) {

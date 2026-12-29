@@ -56,7 +56,7 @@ Gallery, overview, day plan, map, hotel level, meals, included, excluded, option
 
 | Service | State |
 |---|---|
-| Incoming, outgoing, domestic, flights, transport, Umrah and Hajj, corporate, M.I.C.E., schools and universities | Built |
+| Outgoing, domestic, flights, transport, corporate, M.I.C.E., schools and universities | Built |
 | Hotels alone, visa, insurance, meet and assist, medical, DMC and partners | Off |
 | VIP services, white label | Backlog, not confirmed |
 | Team, certifications, careers pages | Backlog, no information supplied |

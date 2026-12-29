@@ -1,7 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
 import { signIn, visitor } from "./helpers";
-const PAGES = ["", "/journeys", "/journeys/cairo-and-the-nile", "/destinations", "/destinations/luxor", "/egypt", "/world", "/experiences", "/experiences/honeymoon", "/services", "/services/umrah-hajj", "/business", "/business/request", "/plan", "/compare", "/favorites", "/mood", "/concierge", "/stories", "/offers", "/about", "/contact", "/account", "/privacy", "/terms", "/photo-credits"];
+const PAGES = ["", "/journeys", "/journeys/cairo-and-the-nile", "/destinations", "/destinations/luxor", "/egypt", "/world", "/experiences", "/experiences/honeymoon", "/services", "/services/outgoing", "/business", "/business/request", "/plan", "/compare", "/favorites", "/mood", "/concierge", "/stories", "/offers", "/about", "/contact", "/account", "/privacy", "/terms", "/photo-credits"];
 async function audit(p: Page, u: string) { const r = await new AxeBuilder({ page: p }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"]).analyze(); expect(r.violations.map((v) => `${u}: ${v.id} ${v.nodes.slice(0, 2).map((n) => n.target.join(" ")).join(" | ")}`)).toEqual([]); }
 
 for (const l of ["en", "ar"]) test(`${l}: every link in the site answers, every page has one h1, metadata and working images`, async ({ browser }) => {

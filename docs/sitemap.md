@@ -65,7 +65,6 @@ Private links, never indexed: `/plan/{token}`, `/quote/{token}`.
 - `/journeys/luxor-eclipse-2027` Luxor eclipse, August 2027
 - `/journeys/istanbul-by-neighbourhood` Istanbul by neighbourhood
 - `/journeys/maldives-for-two` Maldives for two
-- `/journeys/umrah-around-your-family` Umrah, planned around your family
 - `/journeys/history-days-for-schools` History days for schools
 - `/journeys/team-days-by-the-sea` Team days by the sea
 
@@ -83,12 +82,10 @@ Private links, never indexed: `/plan/{token}`, `/quote/{token}`.
 
 ## Services, public
 
-- `/services/egypt-incoming` Incoming travel to Egypt
 - `/services/outgoing` Travel abroad
 - `/services/domestic` Holidays inside Egypt
 - `/services/flights` Flight tickets
 - `/services/transport` Transportation
-- `/services/umrah-hajj` Umrah and Hajj
 - `/services/corporate-travel` Corporate travel
 - `/services/mice` Meetings, incentives, conferences
 - `/services/schools-universities` School and university trips
@@ -105,7 +102,6 @@ Private links, never indexed: `/plan/{token}`, `/quote/{token}`.
 ## Travel notes
 
 - `/stories/what-does-the-price-include` What does the price include?
-- `/stories/umrah-questions-before-you-pay` Umrah: five questions before you pay
 - `/stories/two-days-in-luxor-after-your-conference` Two days in Luxor after your conference
 - `/stories/luxor-eclipse-guide` A practical guide to the 2027 eclipse
 - `/stories/your-company-trip-on-one-page` Your company trip, on one page
